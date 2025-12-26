@@ -1,0 +1,14 @@
+D:\yes\2 курс\3 sem\Паттерны\лабы\лабы\lab05\lab05\bin\Debug\net8.0\lab05.exe
+D:\yes\2 курс\3 sem\Паттерны\лабы\лабы\lab05\lab05\bin\Debug\net8.0\lab05.deps.json
+D:\yes\2 курс\3 sem\Паттерны\лабы\лабы\lab05\lab05\bin\Debug\net8.0\lab05.runtimeconfig.json
+D:\yes\2 курс\3 sem\Паттерны\лабы\лабы\lab05\lab05\bin\Debug\net8.0\lab05.dll
+D:\yes\2 курс\3 sem\Паттерны\лабы\лабы\lab05\lab05\bin\Debug\net8.0\lab05.pdb
+D:\yes\2 курс\3 sem\Паттерны\лабы\лабы\lab05\lab05\obj\Debug\net8.0\lab05.GeneratedMSBuildEditorConfig.editorconfig
+D:\yes\2 курс\3 sem\Паттерны\лабы\лабы\lab05\lab05\obj\Debug\net8.0\lab05.AssemblyInfoInputs.cache
+D:\yes\2 курс\3 sem\Паттерны\лабы\лабы\lab05\lab05\obj\Debug\net8.0\lab05.AssemblyInfo.cs
+D:\yes\2 курс\3 sem\Паттерны\лабы\лабы\lab05\lab05\obj\Debug\net8.0\lab05.csproj.CoreCompileInputs.cache
+D:\yes\2 курс\3 sem\Паттерны\лабы\лабы\lab05\lab05\obj\Debug\net8.0\lab05.dll
+D:\yes\2 курс\3 sem\Паттерны\лабы\лабы\lab05\lab05\obj\Debug\net8.0\refint\lab05.dll
+D:\yes\2 курс\3 sem\Паттерны\лабы\лабы\lab05\lab05\obj\Debug\net8.0\lab05.pdb
+D:\yes\2 курс\3 sem\Паттерны\лабы\лабы\lab05\lab05\obj\Debug\net8.0\lab05.genruntimeconfig.cache
+D:\yes\2 курс\3 sem\Паттерны\лабы\лабы\lab05\lab05\obj\Debug\net8.0\ref\lab05.dll

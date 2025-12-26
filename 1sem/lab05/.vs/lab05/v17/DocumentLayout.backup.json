@@ -1,0 +1,237 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\yes\\2 \u043A\u0443\u0440\u0441\\3 sem\\\u041F\u0430\u0442\u0442\u0435\u0440\u043D\u044B\\\u043B\u0430\u0431\u044B\\\u043B\u0430\u0431\u044B\\lab05\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A6089345-1C7C-4E75-9778-69C571E42F31}|lab05\\lab05.csproj|D:\\yes\\2 \u043A\u0443\u0440\u0441\\3 sem\\\u041F\u0430\u0442\u0442\u0435\u0440\u043D\u044B\\\u043B\u0430\u0431\u044B\\\u043B\u0430\u0431\u044B\\lab05\\lab05\\strwriter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A6089345-1C7C-4E75-9778-69C571E42F31}|lab05\\lab05.csproj|solutionrelative:lab05\\strwriter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A6089345-1C7C-4E75-9778-69C571E42F31}|lab05\\lab05.csproj|D:\\yes\\2 \u043A\u0443\u0440\u0441\\3 sem\\\u041F\u0430\u0442\u0442\u0435\u0440\u043D\u044B\\\u043B\u0430\u0431\u044B\\\u043B\u0430\u0431\u044B\\lab05\\lab05\\filewriter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A6089345-1C7C-4E75-9778-69C571E42F31}|lab05\\lab05.csproj|solutionrelative:lab05\\filewriter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A6089345-1C7C-4E75-9778-69C571E42F31}|lab05\\lab05.csproj|D:\\yes\\2 \u043A\u0443\u0440\u0441\\3 sem\\\u041F\u0430\u0442\u0442\u0435\u0440\u043D\u044B\\\u043B\u0430\u0431\u044B\\\u043B\u0430\u0431\u044B\\lab05\\lab05\\iwriter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A6089345-1C7C-4E75-9778-69C571E42F31}|lab05\\lab05.csproj|solutionrelative:lab05\\iwriter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A6089345-1C7C-4E75-9778-69C571E42F31}|lab05\\lab05.csproj|d:\\yes\\2 \u043A\u0443\u0440\u0441\\3 sem\\\u043F\u0430\u0442\u0442\u0435\u0440\u043D\u044B\\\u043B\u0430\u0431\u044B\\\u043B\u0430\u0431\u044B\\lab05\\lab05\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A6089345-1C7C-4E75-9778-69C571E42F31}|lab05\\lab05.csproj|solutionrelative:lab05\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A6089345-1C7C-4E75-9778-69C571E42F31}|lab05\\lab05.csproj|D:\\yes\\2 \u043A\u0443\u0440\u0441\\3 sem\\\u041F\u0430\u0442\u0442\u0435\u0440\u043D\u044B\\\u043B\u0430\u0431\u044B\\\u043B\u0430\u0431\u044B\\lab05\\lab05\\decsha512.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A6089345-1C7C-4E75-9778-69C571E42F31}|lab05\\lab05.csproj|solutionrelative:lab05\\decsha512.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A6089345-1C7C-4E75-9778-69C571E42F31}|lab05\\lab05.csproj|D:\\yes\\2 \u043A\u0443\u0440\u0441\\3 sem\\\u041F\u0430\u0442\u0442\u0435\u0440\u043D\u044B\\\u043B\u0430\u0431\u044B\\\u043B\u0430\u0431\u044B\\lab05\\lab05\\decrsa.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A6089345-1C7C-4E75-9778-69C571E42F31}|lab05\\lab05.csproj|solutionrelative:lab05\\decrsa.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A6089345-1C7C-4E75-9778-69C571E42F31}|lab05\\lab05.csproj|D:\\yes\\2 \u043A\u0443\u0440\u0441\\3 sem\\\u041F\u0430\u0442\u0442\u0435\u0440\u043D\u044B\\\u043B\u0430\u0431\u044B\\\u043B\u0430\u0431\u044B\\lab05\\lab05\\decorator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A6089345-1C7C-4E75-9778-69C571E42F31}|lab05\\lab05.csproj|solutionrelative:lab05\\decorator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A6089345-1C7C-4E75-9778-69C571E42F31}|lab05\\lab05.csproj|D:\\yes\\2 \u043A\u0443\u0440\u0441\\3 sem\\\u041F\u0430\u0442\u0442\u0435\u0440\u043D\u044B\\\u043B\u0430\u0431\u044B\\\u043B\u0430\u0431\u044B\\lab05\\lab05\\decmd5.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A6089345-1C7C-4E75-9778-69C571E42F31}|lab05\\lab05.csproj|solutionrelative:lab05\\decmd5.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A6089345-1C7C-4E75-9778-69C571E42F31}|lab05\\lab05.csproj|D:\\yes\\2 \u043A\u0443\u0440\u0441\\3 sem\\\u041F\u0430\u0442\u0442\u0435\u0440\u043D\u044B\\\u043B\u0430\u0431\u044B\\\u043B\u0430\u0431\u044B\\lab05\\lab05\\constant.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A6089345-1C7C-4E75-9778-69C571E42F31}|lab05\\lab05.csproj|solutionrelative:lab05\\constant.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A6089345-1C7C-4E75-9778-69C571E42F31}|lab05\\lab05.csproj|D:\\yes\\2 \u043A\u0443\u0440\u0441\\3 sem\\\u041F\u0430\u0442\u0442\u0435\u0440\u043D\u044B\\\u043B\u0430\u0431\u044B\\\u043B\u0430\u0431\u044B\\lab05\\lab05\\tests\\test2.txt||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{A6089345-1C7C-4E75-9778-69C571E42F31}|lab05\\lab05.csproj|solutionrelative:lab05\\tests\\test2.txt||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A6089345-1C7C-4E75-9778-69C571E42F31}|lab05\\lab05.csproj|D:\\yes\\2 \u043A\u0443\u0440\u0441\\3 sem\\\u041F\u0430\u0442\u0442\u0435\u0440\u043D\u044B\\\u043B\u0430\u0431\u044B\\\u043B\u0430\u0431\u044B\\lab05\\lab05\\tests\\test12.txt||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{A6089345-1C7C-4E75-9778-69C571E42F31}|lab05\\lab05.csproj|solutionrelative:lab05\\tests\\test12.txt||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A6089345-1C7C-4E75-9778-69C571E42F31}|lab05\\lab05.csproj|D:\\yes\\2 \u043A\u0443\u0440\u0441\\3 sem\\\u041F\u0430\u0442\u0442\u0435\u0440\u043D\u044B\\\u043B\u0430\u0431\u044B\\\u043B\u0430\u0431\u044B\\lab05\\lab05\\tests\\test13.txt||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{A6089345-1C7C-4E75-9778-69C571E42F31}|lab05\\lab05.csproj|solutionrelative:lab05\\tests\\test13.txt||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A6089345-1C7C-4E75-9778-69C571E42F31}|lab05\\lab05.csproj|D:\\yes\\2 \u043A\u0443\u0440\u0441\\3 sem\\\u041F\u0430\u0442\u0442\u0435\u0440\u043D\u044B\\\u043B\u0430\u0431\u044B\\\u043B\u0430\u0431\u044B\\lab05\\lab05\\tests\\test4.txt||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{A6089345-1C7C-4E75-9778-69C571E42F31}|lab05\\lab05.csproj|solutionrelative:lab05\\tests\\test4.txt||{8B382828-6202-11D1-8870-0000F87579D2}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 9,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\yes\\2 \u043A\u0443\u0440\u0441\\3 sem\\\u041F\u0430\u0442\u0442\u0435\u0440\u043D\u044B\\\u043B\u0430\u0431\u044B\\\u043B\u0430\u0431\u044B\\lab05\\lab05\\Program.cs",
+              "RelativeDocumentMoniker": "lab05\\Program.cs",
+              "ToolTip": "D:\\yes\\2 \u043A\u0443\u0440\u0441\\3 sem\\\u041F\u0430\u0442\u0442\u0435\u0440\u043D\u044B\\\u043B\u0430\u0431\u044B\\\u043B\u0430\u0431\u044B\\lab05\\lab05\\Program.cs",
+              "RelativeToolTip": "lab05\\Program.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAPUAAAAVAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-08T19:49:36.976Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "test13.txt",
+              "DocumentMoniker": "D:\\yes\\2 \u043A\u0443\u0440\u0441\\3 sem\\\u041F\u0430\u0442\u0442\u0435\u0440\u043D\u044B\\\u043B\u0430\u0431\u044B\\\u043B\u0430\u0431\u044B\\lab05\\lab05\\Tests\\test13.txt",
+              "RelativeDocumentMoniker": "lab05\\Tests\\test13.txt",
+              "ToolTip": "D:\\yes\\2 \u043A\u0443\u0440\u0441\\3 sem\\\u041F\u0430\u0442\u0442\u0435\u0440\u043D\u044B\\\u043B\u0430\u0431\u044B\\\u043B\u0430\u0431\u044B\\lab05\\lab05\\Tests\\test13.txt",
+              "RelativeToolTip": "lab05\\Tests\\test13.txt",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAABKBAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003109|",
+              "WhenOpened": "2024-11-24T19:38:10.463Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "test2.txt",
+              "DocumentMoniker": "D:\\yes\\2 \u043A\u0443\u0440\u0441\\3 sem\\\u041F\u0430\u0442\u0442\u0435\u0440\u043D\u044B\\\u043B\u0430\u0431\u044B\\\u043B\u0430\u0431\u044B\\lab05\\lab05\\Tests\\test2.txt",
+              "RelativeDocumentMoniker": "lab05\\Tests\\test2.txt",
+              "ToolTip": "D:\\yes\\2 \u043A\u0443\u0440\u0441\\3 sem\\\u041F\u0430\u0442\u0442\u0435\u0440\u043D\u044B\\\u043B\u0430\u0431\u044B\\\u043B\u0430\u0431\u044B\\lab05\\lab05\\Tests\\test2.txt",
+              "RelativeToolTip": "lab05\\Tests\\test2.txt",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAABKBAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003109|",
+              "WhenOpened": "2024-11-24T19:38:09.999Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "test4.txt",
+              "DocumentMoniker": "D:\\yes\\2 \u043A\u0443\u0440\u0441\\3 sem\\\u041F\u0430\u0442\u0442\u0435\u0440\u043D\u044B\\\u043B\u0430\u0431\u044B\\\u043B\u0430\u0431\u044B\\lab05\\lab05\\Tests\\test4.txt",
+              "RelativeDocumentMoniker": "lab05\\Tests\\test4.txt",
+              "ToolTip": "D:\\yes\\2 \u043A\u0443\u0440\u0441\\3 sem\\\u041F\u0430\u0442\u0442\u0435\u0440\u043D\u044B\\\u043B\u0430\u0431\u044B\\\u043B\u0430\u0431\u044B\\lab05\\lab05\\Tests\\test4.txt",
+              "RelativeToolTip": "lab05\\Tests\\test4.txt",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAABUBAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003109|",
+              "WhenOpened": "2024-11-24T19:38:08.918Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Constant.cs",
+              "DocumentMoniker": "D:\\yes\\2 \u043A\u0443\u0440\u0441\\3 sem\\\u041F\u0430\u0442\u0442\u0435\u0440\u043D\u044B\\\u043B\u0430\u0431\u044B\\\u043B\u0430\u0431\u044B\\lab05\\lab05\\Constant.cs",
+              "RelativeDocumentMoniker": "lab05\\Constant.cs",
+              "ToolTip": "D:\\yes\\2 \u043A\u0443\u0440\u0441\\3 sem\\\u041F\u0430\u0442\u0442\u0435\u0440\u043D\u044B\\\u043B\u0430\u0431\u044B\\\u043B\u0430\u0431\u044B\\lab05\\lab05\\Constant.cs",
+              "RelativeToolTip": "lab05\\Constant.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAcAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-23T20:06:10.583Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "DecRSA.cs",
+              "DocumentMoniker": "D:\\yes\\2 \u043A\u0443\u0440\u0441\\3 sem\\\u041F\u0430\u0442\u0442\u0435\u0440\u043D\u044B\\\u043B\u0430\u0431\u044B\\\u043B\u0430\u0431\u044B\\lab05\\lab05\\DecRSA.cs",
+              "RelativeDocumentMoniker": "lab05\\DecRSA.cs",
+              "ToolTip": "D:\\yes\\2 \u043A\u0443\u0440\u0441\\3 sem\\\u041F\u0430\u0442\u0442\u0435\u0440\u043D\u044B\\\u043B\u0430\u0431\u044B\\\u043B\u0430\u0431\u044B\\lab05\\lab05\\DecRSA.cs",
+              "RelativeToolTip": "lab05\\DecRSA.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAkAAAAFAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-23T20:04:50.581Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "DecMD5.cs",
+              "DocumentMoniker": "D:\\yes\\2 \u043A\u0443\u0440\u0441\\3 sem\\\u041F\u0430\u0442\u0442\u0435\u0440\u043D\u044B\\\u043B\u0430\u0431\u044B\\\u043B\u0430\u0431\u044B\\lab05\\lab05\\DecMD5.cs",
+              "RelativeDocumentMoniker": "lab05\\DecMD5.cs",
+              "ToolTip": "D:\\yes\\2 \u043A\u0443\u0440\u0441\\3 sem\\\u041F\u0430\u0442\u0442\u0435\u0440\u043D\u044B\\\u043B\u0430\u0431\u044B\\\u043B\u0430\u0431\u044B\\lab05\\lab05\\DecMD5.cs",
+              "RelativeToolTip": "lab05\\DecMD5.cs",
+              "ViewState": "AQIAAAkAAAAAAAAAAAA1wBEAAAAIAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-23T20:03:15.57Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "DecSHA512.cs",
+              "DocumentMoniker": "D:\\yes\\2 \u043A\u0443\u0440\u0441\\3 sem\\\u041F\u0430\u0442\u0442\u0435\u0440\u043D\u044B\\\u043B\u0430\u0431\u044B\\\u043B\u0430\u0431\u044B\\lab05\\lab05\\DecSHA512.cs",
+              "RelativeDocumentMoniker": "lab05\\DecSHA512.cs",
+              "ToolTip": "D:\\yes\\2 \u043A\u0443\u0440\u0441\\3 sem\\\u041F\u0430\u0442\u0442\u0435\u0440\u043D\u044B\\\u043B\u0430\u0431\u044B\\\u043B\u0430\u0431\u044B\\lab05\\lab05\\DecSHA512.cs",
+              "RelativeToolTip": "lab05\\DecSHA512.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABMAAAAFAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-08T20:00:40.192Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Decorator.cs",
+              "DocumentMoniker": "D:\\yes\\2 \u043A\u0443\u0440\u0441\\3 sem\\\u041F\u0430\u0442\u0442\u0435\u0440\u043D\u044B\\\u043B\u0430\u0431\u044B\\\u043B\u0430\u0431\u044B\\lab05\\lab05\\Decorator.cs",
+              "RelativeDocumentMoniker": "lab05\\Decorator.cs",
+              "ToolTip": "D:\\yes\\2 \u043A\u0443\u0440\u0441\\3 sem\\\u041F\u0430\u0442\u0442\u0435\u0440\u043D\u044B\\\u043B\u0430\u0431\u044B\\\u043B\u0430\u0431\u044B\\lab05\\lab05\\Decorator.cs",
+              "RelativeToolTip": "lab05\\Decorator.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAA4AAAABAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-08T19:59:00.908Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "StrWriter.cs",
+              "DocumentMoniker": "D:\\yes\\2 \u043A\u0443\u0440\u0441\\3 sem\\\u041F\u0430\u0442\u0442\u0435\u0440\u043D\u044B\\\u043B\u0430\u0431\u044B\\\u043B\u0430\u0431\u044B\\lab05\\lab05\\StrWriter.cs",
+              "RelativeDocumentMoniker": "lab05\\StrWriter.cs",
+              "ToolTip": "D:\\yes\\2 \u043A\u0443\u0440\u0441\\3 sem\\\u041F\u0430\u0442\u0442\u0435\u0440\u043D\u044B\\\u043B\u0430\u0431\u044B\\\u043B\u0430\u0431\u044B\\lab05\\lab05\\StrWriter.cs",
+              "RelativeToolTip": "lab05\\StrWriter.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAkAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-08T19:58:17.039Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "FileWriter.cs",
+              "DocumentMoniker": "D:\\yes\\2 \u043A\u0443\u0440\u0441\\3 sem\\\u041F\u0430\u0442\u0442\u0435\u0440\u043D\u044B\\\u043B\u0430\u0431\u044B\\\u043B\u0430\u0431\u044B\\lab05\\lab05\\FileWriter.cs",
+              "RelativeDocumentMoniker": "lab05\\FileWriter.cs",
+              "ToolTip": "D:\\yes\\2 \u043A\u0443\u0440\u0441\\3 sem\\\u041F\u0430\u0442\u0442\u0435\u0440\u043D\u044B\\\u043B\u0430\u0431\u044B\\\u043B\u0430\u0431\u044B\\lab05\\lab05\\FileWriter.cs",
+              "RelativeToolTip": "lab05\\FileWriter.cs",
+              "ViewState": "AQIAAAEAAAAAAAAAAAAqwBYAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-08T19:56:02.495Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "IWriter.cs",
+              "DocumentMoniker": "D:\\yes\\2 \u043A\u0443\u0440\u0441\\3 sem\\\u041F\u0430\u0442\u0442\u0435\u0440\u043D\u044B\\\u043B\u0430\u0431\u044B\\\u043B\u0430\u0431\u044B\\lab05\\lab05\\IWriter.cs",
+              "RelativeDocumentMoniker": "lab05\\IWriter.cs",
+              "ToolTip": "D:\\yes\\2 \u043A\u0443\u0440\u0441\\3 sem\\\u041F\u0430\u0442\u0442\u0435\u0440\u043D\u044B\\\u043B\u0430\u0431\u044B\\\u043B\u0430\u0431\u044B\\lab05\\lab05\\IWriter.cs",
+              "RelativeToolTip": "lab05\\IWriter.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAuwAQAAAAQAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-08T19:55:22.125Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "test12.txt",
+              "DocumentMoniker": "D:\\yes\\2 \u043A\u0443\u0440\u0441\\3 sem\\\u041F\u0430\u0442\u0442\u0435\u0440\u043D\u044B\\\u043B\u0430\u0431\u044B\\\u043B\u0430\u0431\u044B\\lab05\\lab05\\Tests\\test12.txt",
+              "RelativeDocumentMoniker": "lab05\\Tests\\test12.txt",
+              "ToolTip": "D:\\yes\\2 \u043A\u0443\u0440\u0441\\3 sem\\\u041F\u0430\u0442\u0442\u0435\u0440\u043D\u044B\\\u043B\u0430\u0431\u044B\\\u043B\u0430\u0431\u044B\\lab05\\lab05\\Tests\\test12.txt",
+              "RelativeToolTip": "lab05\\Tests\\test12.txt",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAABKBAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003109|",
+              "WhenOpened": "2024-11-24T19:38:10.898Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

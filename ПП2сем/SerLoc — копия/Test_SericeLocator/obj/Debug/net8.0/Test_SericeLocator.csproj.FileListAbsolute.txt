@@ -1,0 +1,5 @@
+D:\4сем\пп1\SerLoc\Test_SericeLocator\obj\Debug\net8.0\Test_SericeLocator.csproj.AssemblyReference.cache
+D:\4сем\пп1\SerLoc\Test_SericeLocator\obj\Debug\net8.0\Test_SericeLocator.GeneratedMSBuildEditorConfig.editorconfig
+D:\4сем\пп1\SerLoc\Test_SericeLocator\obj\Debug\net8.0\Test_SericeLocator.AssemblyInfoInputs.cache
+D:\4сем\пп1\SerLoc\Test_SericeLocator\obj\Debug\net8.0\Test_SericeLocator.AssemblyInfo.cs
+D:\4сем\пп1\SerLoc\Test_SericeLocator\obj\Debug\net8.0\Test_SericeLocator.csproj.CoreCompileInputs.cache

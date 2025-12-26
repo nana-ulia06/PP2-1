@@ -1,0 +1,14 @@
+D:\yes\2 курс\3 sem\Паттерны\лабы\лабы\lab03\lab03\bin\Debug\net8.0\lab03.exe
+D:\yes\2 курс\3 sem\Паттерны\лабы\лабы\lab03\lab03\bin\Debug\net8.0\lab03.deps.json
+D:\yes\2 курс\3 sem\Паттерны\лабы\лабы\lab03\lab03\bin\Debug\net8.0\lab03.runtimeconfig.json
+D:\yes\2 курс\3 sem\Паттерны\лабы\лабы\lab03\lab03\bin\Debug\net8.0\lab03.dll
+D:\yes\2 курс\3 sem\Паттерны\лабы\лабы\lab03\lab03\bin\Debug\net8.0\lab03.pdb
+D:\yes\2 курс\3 sem\Паттерны\лабы\лабы\lab03\lab03\obj\Debug\net8.0\lab03.GeneratedMSBuildEditorConfig.editorconfig
+D:\yes\2 курс\3 sem\Паттерны\лабы\лабы\lab03\lab03\obj\Debug\net8.0\lab03.AssemblyInfoInputs.cache
+D:\yes\2 курс\3 sem\Паттерны\лабы\лабы\lab03\lab03\obj\Debug\net8.0\lab03.AssemblyInfo.cs
+D:\yes\2 курс\3 sem\Паттерны\лабы\лабы\lab03\lab03\obj\Debug\net8.0\lab03.csproj.CoreCompileInputs.cache
+D:\yes\2 курс\3 sem\Паттерны\лабы\лабы\lab03\lab03\obj\Debug\net8.0\lab03.dll
+D:\yes\2 курс\3 sem\Паттерны\лабы\лабы\lab03\lab03\obj\Debug\net8.0\refint\lab03.dll
+D:\yes\2 курс\3 sem\Паттерны\лабы\лабы\lab03\lab03\obj\Debug\net8.0\lab03.pdb
+D:\yes\2 курс\3 sem\Паттерны\лабы\лабы\lab03\lab03\obj\Debug\net8.0\lab03.genruntimeconfig.cache
+D:\yes\2 курс\3 sem\Паттерны\лабы\лабы\lab03\lab03\obj\Debug\net8.0\ref\lab03.dll

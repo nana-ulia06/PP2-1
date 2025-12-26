@@ -1,0 +1,11 @@
+D:\Университет\2 курс\ПП\ПП2сем\lab4\ServiceLocator\bin\Debug\net8.0\ServiceLocator.deps.json
+D:\Университет\2 курс\ПП\ПП2сем\lab4\ServiceLocator\bin\Debug\net8.0\ServiceLocator.dll
+D:\Университет\2 курс\ПП\ПП2сем\lab4\ServiceLocator\bin\Debug\net8.0\ServiceLocator.pdb
+D:\Университет\2 курс\ПП\ПП2сем\lab4\ServiceLocator\obj\Debug\net8.0\ServiceLocator.GeneratedMSBuildEditorConfig.editorconfig
+D:\Университет\2 курс\ПП\ПП2сем\lab4\ServiceLocator\obj\Debug\net8.0\ServiceLocator.AssemblyInfoInputs.cache
+D:\Университет\2 курс\ПП\ПП2сем\lab4\ServiceLocator\obj\Debug\net8.0\ServiceLocator.AssemblyInfo.cs
+D:\Университет\2 курс\ПП\ПП2сем\lab4\ServiceLocator\obj\Debug\net8.0\ServiceLocator.csproj.CoreCompileInputs.cache
+D:\Университет\2 курс\ПП\ПП2сем\lab4\ServiceLocator\obj\Debug\net8.0\ServiceLocator.dll
+D:\Университет\2 курс\ПП\ПП2сем\lab4\ServiceLocator\obj\Debug\net8.0\refint\ServiceLocator.dll
+D:\Университет\2 курс\ПП\ПП2сем\lab4\ServiceLocator\obj\Debug\net8.0\ServiceLocator.pdb
+D:\Университет\2 курс\ПП\ПП2сем\lab4\ServiceLocator\obj\Debug\net8.0\ref\ServiceLocator.dll

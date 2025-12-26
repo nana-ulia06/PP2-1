@@ -1,0 +1,267 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\4\u0441\u0435\u043C\\\u043F\u043F1\\SerLoc\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{DA3B1AA9-D5C0-4186-8D0B-B882549AE53B}|SerLoc\\ServiceLocator.csproj|d:\\4\u0441\u0435\u043C\\\u043F\u043F1\\serloc\\serloc\\singletonlocator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DA3B1AA9-D5C0-4186-8D0B-B882549AE53B}|SerLoc\\ServiceLocator.csproj|solutionrelative:serloc\\singletonlocator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DA3B1AA9-D5C0-4186-8D0B-B882549AE53B}|SerLoc\\ServiceLocator.csproj|d:\\4\u0441\u0435\u043C\\\u043F\u043F1\\serloc\\serloc\\interfaces.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DA3B1AA9-D5C0-4186-8D0B-B882549AE53B}|SerLoc\\ServiceLocator.csproj|solutionrelative:serloc\\interfaces.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DA3B1AA9-D5C0-4186-8D0B-B882549AE53B}|SerLoc\\ServiceLocator.csproj|d:\\4\u0441\u0435\u043C\\\u043F\u043F1\\serloc\\serloc\\scopelocator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DA3B1AA9-D5C0-4186-8D0B-B882549AE53B}|SerLoc\\ServiceLocator.csproj|solutionrelative:serloc\\scopelocator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6B404695-FDA9-4B99-8567-6F71FC1312FA}|Tesr_SL_LES\\Test_SL_LES.csproj|d:\\4\u0441\u0435\u043C\\\u043F\u043F1\\serloc\\tesr_sl_les\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6B404695-FDA9-4B99-8567-6F71FC1312FA}|Tesr_SL_LES\\Test_SL_LES.csproj|solutionrelative:tesr_sl_les\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6B404695-FDA9-4B99-8567-6F71FC1312FA}|Tesr_SL_LES\\Test_SL_LES.csproj|d:\\4\u0441\u0435\u043C\\\u043F\u043F1\\serloc\\tesr_sl_les\\cashcelebrities.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6B404695-FDA9-4B99-8567-6F71FC1312FA}|Tesr_SL_LES\\Test_SL_LES.csproj|solutionrelative:tesr_sl_les\\cashcelebrities.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0C922682-9D1F-4576-965B-9102EC1B0C1E}|Test_SL\\Test_SL.csproj|d:\\4\u0441\u0435\u043C\\\u043F\u043F1\\serloc\\test_sl\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0C922682-9D1F-4576-965B-9102EC1B0C1E}|Test_SL\\Test_SL.csproj|solutionrelative:test_sl\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6B404695-FDA9-4B99-8567-6F71FC1312FA}|Tesr_SL_LES\\Test_SL_LES.csproj|d:\\4\u0441\u0435\u043C\\\u043F\u043F1\\serloc\\tesr_sl_les\\test_sl_les.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|",
+      "RelativeMoniker": "D:0:0:{6B404695-FDA9-4B99-8567-6F71FC1312FA}|Tesr_SL_LES\\Test_SL_LES.csproj|solutionrelative:tesr_sl_les\\test_sl_les.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DA3B1AA9-D5C0-4186-8D0B-B882549AE53B}|SerLoc\\ServiceLocator.csproj|d:\\4\u0441\u0435\u043C\\\u043F\u043F1\\serloc\\serloc\\transientlocator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DA3B1AA9-D5C0-4186-8D0B-B882549AE53B}|SerLoc\\ServiceLocator.csproj|solutionrelative:serloc\\transientlocator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{56272A0D-D170-4462-A664-1F501425B142}|DAL_LES\\DAL_LES.csproj|d:\\4\u0441\u0435\u043C\\\u043F\u043F1\\serloc\\dal_les\\celebrity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{56272A0D-D170-4462-A664-1F501425B142}|DAL_LES\\DAL_LES.csproj|solutionrelative:dal_les\\celebrity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{56272A0D-D170-4462-A664-1F501425B142}|DAL_LES\\DAL_LES.csproj|d:\\4\u0441\u0435\u043C\\\u043F\u043F1\\serloc\\dal_les\\context.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{56272A0D-D170-4462-A664-1F501425B142}|DAL_LES\\DAL_LES.csproj|solutionrelative:dal_les\\context.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{56272A0D-D170-4462-A664-1F501425B142}|DAL_LES\\DAL_LES.csproj|d:\\4\u0441\u0435\u043C\\\u043F\u043F1\\serloc\\dal_les\\irepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{56272A0D-D170-4462-A664-1F501425B142}|DAL_LES\\DAL_LES.csproj|solutionrelative:dal_les\\irepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{56272A0D-D170-4462-A664-1F501425B142}|DAL_LES\\DAL_LES.csproj|d:\\4\u0441\u0435\u043C\\\u043F\u043F1\\serloc\\dal_les\\lifeevent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{56272A0D-D170-4462-A664-1F501425B142}|DAL_LES\\DAL_LES.csproj|solutionrelative:dal_les\\lifeevent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{56272A0D-D170-4462-A664-1F501425B142}|DAL_LES\\DAL_LES.csproj|d:\\4\u0441\u0435\u043C\\\u043F\u043F1\\serloc\\dal_les\\repository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{56272A0D-D170-4462-A664-1F501425B142}|DAL_LES\\DAL_LES.csproj|solutionrelative:dal_les\\repository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B5C38BAC-0F2B-4336-BA45-2C0AE4B73299}|Test_DAL_LES\\Test_DAL_LES.csproj|d:\\4\u0441\u0435\u043C\\\u043F\u043F1\\serloc\\test_dal_les\\test_dal_les.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{B5C38BAC-0F2B-4336-BA45-2C0AE4B73299}|Test_DAL_LES\\Test_DAL_LES.csproj|solutionrelative:test_dal_les\\test_dal_les.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C88571A5-0D3D-4350-A2C5-690E9ED59323}|Test_ServiceLocator\\Test_ServiceLocator.csproj|d:\\4\u0441\u0435\u043C\\\u043F\u043F1\\serloc\\test_servicelocator\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C88571A5-0D3D-4350-A2C5-690E9ED59323}|Test_ServiceLocator\\Test_ServiceLocator.csproj|solutionrelative:test_servicelocator\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ScopeLocator.cs",
+              "DocumentMoniker": "D:\\4\u0441\u0435\u043C\\\u043F\u043F1\\SerLoc\\SerLoc\\ScopeLocator.cs",
+              "RelativeDocumentMoniker": "SerLoc\\ScopeLocator.cs",
+              "ToolTip": "D:\\4\u0441\u0435\u043C\\\u043F\u043F1\\SerLoc\\SerLoc\\ScopeLocator.cs",
+              "RelativeToolTip": "SerLoc\\ScopeLocator.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-21T05:22:27.045Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "SingletonLocator.cs",
+              "DocumentMoniker": "D:\\4\u0441\u0435\u043C\\\u043F\u043F1\\SerLoc\\SerLoc\\SingletonLocator.cs",
+              "RelativeDocumentMoniker": "SerLoc\\SingletonLocator.cs",
+              "ToolTip": "D:\\4\u0441\u0435\u043C\\\u043F\u043F1\\SerLoc\\SerLoc\\SingletonLocator.cs*",
+              "RelativeToolTip": "SerLoc\\SingletonLocator.cs*",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAowBgAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-21T20:04:53.95Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Interfaces.cs",
+              "DocumentMoniker": "D:\\4\u0441\u0435\u043C\\\u043F\u043F1\\SerLoc\\SerLoc\\Interfaces.cs",
+              "RelativeDocumentMoniker": "SerLoc\\Interfaces.cs",
+              "ToolTip": "D:\\4\u0441\u0435\u043C\\\u043F\u043F1\\SerLoc\\SerLoc\\Interfaces.cs*",
+              "RelativeToolTip": "SerLoc\\Interfaces.cs*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAABOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-21T05:15:37.013Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\4\u0441\u0435\u043C\\\u043F\u043F1\\SerLoc\\Tesr_SL_LES\\Program.cs",
+              "RelativeDocumentMoniker": "Tesr_SL_LES\\Program.cs",
+              "ToolTip": "D:\\4\u0441\u0435\u043C\\\u043F\u043F1\\SerLoc\\Tesr_SL_LES\\Program.cs",
+              "RelativeToolTip": "Tesr_SL_LES\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEcAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-22T03:17:46.073Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "CashCelebrities.cs",
+              "DocumentMoniker": "D:\\4\u0441\u0435\u043C\\\u043F\u043F1\\SerLoc\\Tesr_SL_LES\\CashCelebrities.cs",
+              "RelativeDocumentMoniker": "Tesr_SL_LES\\CashCelebrities.cs",
+              "ToolTip": "D:\\4\u0441\u0435\u043C\\\u043F\u043F1\\SerLoc\\Tesr_SL_LES\\CashCelebrities.cs",
+              "RelativeToolTip": "Tesr_SL_LES\\CashCelebrities.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAAAcAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-22T03:56:08.56Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Test_SL_LES",
+              "DocumentMoniker": "D:\\4\u0441\u0435\u043C\\\u043F\u043F1\\SerLoc\\Tesr_SL_LES\\Test_SL_LES.csproj",
+              "RelativeDocumentMoniker": "Tesr_SL_LES\\Test_SL_LES.csproj",
+              "ToolTip": "D:\\4\u0441\u0435\u043C\\\u043F\u043F1\\SerLoc\\Tesr_SL_LES\\Test_SL_LES.csproj",
+              "RelativeToolTip": "Tesr_SL_LES\\Test_SL_LES.csproj",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-04-22T03:44:56.165Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Celebrity.cs",
+              "DocumentMoniker": "D:\\4\u0441\u0435\u043C\\\u043F\u043F1\\SerLoc\\DAL_LES\\Celebrity.cs",
+              "RelativeDocumentMoniker": "DAL_LES\\Celebrity.cs",
+              "ToolTip": "D:\\4\u0441\u0435\u043C\\\u043F\u043F1\\SerLoc\\DAL_LES\\Celebrity.cs",
+              "RelativeToolTip": "DAL_LES\\Celebrity.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAqwBIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-22T03:11:29.322Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "TransientLocator.cs",
+              "DocumentMoniker": "D:\\4\u0441\u0435\u043C\\\u043F\u043F1\\SerLoc\\SerLoc\\TransientLocator.cs",
+              "RelativeDocumentMoniker": "SerLoc\\TransientLocator.cs",
+              "ToolTip": "D:\\4\u0441\u0435\u043C\\\u043F\u043F1\\SerLoc\\SerLoc\\TransientLocator.cs",
+              "RelativeToolTip": "SerLoc\\TransientLocator.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-21T05:15:39.867Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Context.cs",
+              "DocumentMoniker": "D:\\4\u0441\u0435\u043C\\\u043F\u043F1\\SerLoc\\DAL_LES\\Context.cs",
+              "RelativeDocumentMoniker": "DAL_LES\\Context.cs",
+              "ToolTip": "D:\\4\u0441\u0435\u043C\\\u043F\u043F1\\SerLoc\\DAL_LES\\Context.cs",
+              "RelativeToolTip": "DAL_LES\\Context.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAYwB4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-22T03:12:00.235Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "IRepository.cs",
+              "DocumentMoniker": "D:\\4\u0441\u0435\u043C\\\u043F\u043F1\\SerLoc\\DAL_LES\\IRepository.cs",
+              "RelativeDocumentMoniker": "DAL_LES\\IRepository.cs",
+              "ToolTip": "D:\\4\u0441\u0435\u043C\\\u043F\u043F1\\SerLoc\\DAL_LES\\IRepository.cs",
+              "RelativeToolTip": "DAL_LES\\IRepository.cs",
+              "ViewState": "AgIAAB0AAAAAAAAAAAAuwCwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-22T03:12:26.281Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\4\u0441\u0435\u043C\\\u043F\u043F1\\SerLoc\\Test_SL\\Program.cs",
+              "RelativeDocumentMoniker": "Test_SL\\Program.cs",
+              "ToolTip": "D:\\4\u0441\u0435\u043C\\\u043F\u043F1\\SerLoc\\Test_SL\\Program.cs",
+              "RelativeToolTip": "Test_SL\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-22T03:50:23.3Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Lifeevent.cs",
+              "DocumentMoniker": "D:\\4\u0441\u0435\u043C\\\u043F\u043F1\\SerLoc\\DAL_LES\\Lifeevent.cs",
+              "RelativeDocumentMoniker": "DAL_LES\\Lifeevent.cs",
+              "ToolTip": "D:\\4\u0441\u0435\u043C\\\u043F\u043F1\\SerLoc\\DAL_LES\\Lifeevent.cs",
+              "RelativeToolTip": "DAL_LES\\Lifeevent.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAA6wBUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-22T03:12:48.218Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Repository.cs",
+              "DocumentMoniker": "D:\\4\u0441\u0435\u043C\\\u043F\u043F1\\SerLoc\\DAL_LES\\Repository.cs",
+              "RelativeDocumentMoniker": "DAL_LES\\Repository.cs",
+              "ToolTip": "D:\\4\u0441\u0435\u043C\\\u043F\u043F1\\SerLoc\\DAL_LES\\Repository.cs",
+              "RelativeToolTip": "DAL_LES\\Repository.cs",
+              "ViewState": "AgIAAGQAAAAAAAAAAAAQwHUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-22T03:13:10.595Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Test_DAL_LES.csproj",
+              "DocumentMoniker": "D:\\4\u0441\u0435\u043C\\\u043F\u043F1\\SerLoc\\Test_DAL_LES\\Test_DAL_LES.csproj",
+              "RelativeDocumentMoniker": "Test_DAL_LES\\Test_DAL_LES.csproj",
+              "ToolTip": "D:\\4\u0441\u0435\u043C\\\u043F\u043F1\\SerLoc\\Test_DAL_LES\\Test_DAL_LES.csproj",
+              "RelativeToolTip": "Test_DAL_LES\\Test_DAL_LES.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-04-22T03:23:04.69Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\4\u0441\u0435\u043C\\\u043F\u043F1\\SerLoc\\Test_ServiceLocator\\Program.cs",
+              "RelativeDocumentMoniker": "Test_ServiceLocator\\Program.cs",
+              "ToolTip": "D:\\4\u0441\u0435\u043C\\\u043F\u043F1\\SerLoc\\Test_ServiceLocator\\Program.cs",
+              "RelativeToolTip": "Test_ServiceLocator\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-21T20:26:40.147Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

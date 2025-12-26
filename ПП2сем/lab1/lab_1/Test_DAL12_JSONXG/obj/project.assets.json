@@ -1,0 +1,124 @@
+{
+  "version": 3,
+  "targets": {
+    "net8.0": {
+      "DAL12_JSONXG/1.0.0": {
+        "type": "project",
+        "framework": ".NETCoreApp,Version=v8.0",
+        "dependencies": {
+          "GREPO": "1.0.0"
+        },
+        "compile": {
+          "bin/placeholder/DAL12_JSONXG.dll": {}
+        },
+        "runtime": {
+          "bin/placeholder/DAL12_JSONXG.dll": {}
+        }
+      },
+      "GREPO/1.0.0": {
+        "type": "project",
+        "framework": ".NETCoreApp,Version=v8.0",
+        "compile": {
+          "bin/placeholder/GREPO.dll": {}
+        },
+        "runtime": {
+          "bin/placeholder/GREPO.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "DAL12_JSONXG/1.0.0": {
+      "type": "project",
+      "path": "../DAL12_JSONXG/DAL12_JSONXG.csproj",
+      "msbuildProject": "../DAL12_JSONXG/DAL12_JSONXG.csproj"
+    },
+    "GREPO/1.0.0": {
+      "type": "project",
+      "path": "../GREPO/GREPO.csproj",
+      "msbuildProject": "../GREPO/GREPO.csproj"
+    }
+  },
+  "projectFileDependencyGroups": {
+    "net8.0": [
+      "DAL12_JSONXG >= 1.0.0",
+      "GREPO >= 1.0.0"
+    ]
+  },
+  "packageFolders": {
+    "C:\\Users\\U\\.nuget\\packages\\": {},
+    "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages": {}
+  },
+  "project": {
+    "version": "1.0.0",
+    "restore": {
+      "projectUniqueName": "D:\\Университет\\2 курс\\ПП\\ПП2сем\\lab1\\lab_1\\Test_DAL12_JSONXG\\Test_DAL12_JSONXG.csproj",
+      "projectName": "Test_DAL12_JSONXG",
+      "projectPath": "D:\\Университет\\2 курс\\ПП\\ПП2сем\\lab1\\lab_1\\Test_DAL12_JSONXG\\Test_DAL12_JSONXG.csproj",
+      "packagesPath": "C:\\Users\\U\\.nuget\\packages\\",
+      "outputPath": "D:\\Университет\\2 курс\\ПП\\ПП2сем\\lab1\\lab_1\\Test_DAL12_JSONXG\\obj\\",
+      "projectStyle": "PackageReference",
+      "fallbackFolders": [
+        "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
+      ],
+      "configFilePaths": [
+        "C:\\Users\\U\\AppData\\Roaming\\NuGet\\NuGet.Config",
+        "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
+        "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+      ],
+      "originalTargetFrameworks": [
+        "net8.0"
+      ],
+      "sources": {
+        "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+        "https://api.nuget.org/v3/index.json": {}
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "projectReferences": {
+            "D:\\Университет\\2 курс\\ПП\\ПП2сем\\lab1\\lab_1\\DAL12_JSONXG\\DAL12_JSONXG.csproj": {
+              "projectPath": "D:\\Университет\\2 курс\\ПП\\ПП2сем\\lab1\\lab_1\\DAL12_JSONXG\\DAL12_JSONXG.csproj"
+            },
+            "D:\\Университет\\2 курс\\ПП\\ПП2сем\\lab1\\lab_1\\GREPO\\GREPO.csproj": {
+              "projectPath": "D:\\Университет\\2 курс\\ПП\\ПП2сем\\lab1\\lab_1\\GREPO\\GREPO.csproj"
+            }
+          }
+        }
+      },
+      "warningProperties": {
+        "warnAsError": [
+          "NU1605"
+        ]
+      },
+      "restoreAuditProperties": {
+        "enableAudit": "true",
+        "auditLevel": "low",
+        "auditMode": "direct"
+      },
+      "SdkAnalysisLevel": "9.0.300"
+    },
+    "frameworks": {
+      "net8.0": {
+        "targetAlias": "net8.0",
+        "imports": [
+          "net461",
+          "net462",
+          "net47",
+          "net471",
+          "net472",
+          "net48",
+          "net481"
+        ],
+        "assetTargetFallback": true,
+        "warn": true,
+        "frameworkReferences": {
+          "Microsoft.NETCore.App": {
+            "privateAssets": "all"
+          }
+        },
+        "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.305/PortableRuntimeIdentifierGraph.json"
+      }
+    }
+  }
+}

@@ -1,0 +1,111 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\\u0423\u043D\u0438\u0432\u0435\u0440\u0441\u0438\u0442\u0435\u0442\\2 \u043A\u0443\u0440\u0441\\\u041F\u041F\\Lec03LibN\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{AC23AE1F-3B54-4EA0-AB8C-D90A61E47342}|Lec03LibN\\Lec03LibN.csproj|d:\\\u0443\u043D\u0438\u0432\u0435\u0440\u0441\u0438\u0442\u0435\u0442\\2 \u043A\u0443\u0440\u0441\\\u043F\u043F\\lec03libn\\lec03libn\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AC23AE1F-3B54-4EA0-AB8C-D90A61E47342}|Lec03LibN\\Lec03LibN.csproj|solutionrelative:lec03libn\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AC23AE1F-3B54-4EA0-AB8C-D90A61E47342}|Lec03LibN\\Lec03LibN.csproj|d:\\\u0443\u043D\u0438\u0432\u0435\u0440\u0441\u0438\u0442\u0435\u0442\\2 \u043A\u0443\u0440\u0441\\\u043F\u043F\\lec03libn\\lec03libn\\ibonus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AC23AE1F-3B54-4EA0-AB8C-D90A61E47342}|Lec03LibN\\Lec03LibN.csproj|solutionrelative:lec03libn\\ibonus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BAE0C434-5305-4DE8-B794-D2B63D4BA4EF}|PP03APP\\PP03.csproj|d:\\\u0443\u043D\u0438\u0432\u0435\u0440\u0441\u0438\u0442\u0435\u0442\\2 \u043A\u0443\u0440\u0441\\\u043F\u043F\\lec03libn\\pp03app\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BAE0C434-5305-4DE8-B794-D2B63D4BA4EF}|PP03APP\\PP03.csproj|solutionrelative:pp03app\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AC23AE1F-3B54-4EA0-AB8C-D90A61E47342}|Lec03LibN\\Lec03LibN.csproj|d:\\\u0443\u043D\u0438\u0432\u0435\u0440\u0441\u0438\u0442\u0435\u0442\\2 \u043A\u0443\u0440\u0441\\\u043F\u043F\\lec03libn\\lec03libn\\lec03libn.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AC23AE1F-3B54-4EA0-AB8C-D90A61E47342}|Lec03LibN\\Lec03LibN.csproj|solutionrelative:lec03libn\\lec03libn.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AC23AE1F-3B54-4EA0-AB8C-D90A61E47342}|Lec03LibN\\Lec03LibN.csproj|d:\\\u0443\u043D\u0438\u0432\u0435\u0440\u0441\u0438\u0442\u0435\u0442\\2 \u043A\u0443\u0440\u0441\\\u043F\u043F\\lec03libn\\lec03libn\\ifactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AC23AE1F-3B54-4EA0-AB8C-D90A61E47342}|Lec03LibN\\Lec03LibN.csproj|solutionrelative:lec03libn\\ifactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 100,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Employee.cs",
+              "DocumentMoniker": "D:\\\u0423\u043D\u0438\u0432\u0435\u0440\u0441\u0438\u0442\u0435\u0442\\2 \u043A\u0443\u0440\u0441\\\u041F\u041F\\Lec03LibN\\Lec03LibN\\Employee.cs",
+              "RelativeDocumentMoniker": "Lec03LibN\\Employee.cs",
+              "ToolTip": "D:\\\u0423\u043D\u0438\u0432\u0435\u0440\u0441\u0438\u0442\u0435\u0442\\2 \u043A\u0443\u0440\u0441\\\u041F\u041F\\Lec03LibN\\Lec03LibN\\Employee.cs",
+              "RelativeToolTip": "Lec03LibN\\Employee.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-21T13:42:44.494Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "IBonus.cs",
+              "DocumentMoniker": "D:\\\u0423\u043D\u0438\u0432\u0435\u0440\u0441\u0438\u0442\u0435\u0442\\2 \u043A\u0443\u0440\u0441\\\u041F\u041F\\Lec03LibN\\Lec03LibN\\IBonus.cs",
+              "RelativeDocumentMoniker": "Lec03LibN\\IBonus.cs",
+              "ToolTip": "D:\\\u0423\u043D\u0438\u0432\u0435\u0440\u0441\u0438\u0442\u0435\u0442\\2 \u043A\u0443\u0440\u0441\\\u041F\u041F\\Lec03LibN\\Lec03LibN\\IBonus.cs",
+              "RelativeToolTip": "Lec03LibN\\IBonus.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-21T09:24:52.727Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "IFactory.cs",
+              "DocumentMoniker": "D:\\\u0423\u043D\u0438\u0432\u0435\u0440\u0441\u0438\u0442\u0435\u0442\\2 \u043A\u0443\u0440\u0441\\\u041F\u041F\\Lec03LibN\\Lec03LibN\\IFactory.cs",
+              "RelativeDocumentMoniker": "Lec03LibN\\IFactory.cs",
+              "ToolTip": "D:\\\u0423\u043D\u0438\u0432\u0435\u0440\u0441\u0438\u0442\u0435\u0442\\2 \u043A\u0443\u0440\u0441\\\u041F\u041F\\Lec03LibN\\Lec03LibN\\IFactory.cs",
+              "RelativeToolTip": "Lec03LibN\\IFactory.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-21T09:24:46.276Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Lec03LibN.cs",
+              "DocumentMoniker": "D:\\\u0423\u043D\u0438\u0432\u0435\u0440\u0441\u0438\u0442\u0435\u0442\\2 \u043A\u0443\u0440\u0441\\\u041F\u041F\\Lec03LibN\\Lec03LibN\\Lec03LibN.cs",
+              "RelativeDocumentMoniker": "Lec03LibN\\Lec03LibN.cs",
+              "ToolTip": "D:\\\u0423\u043D\u0438\u0432\u0435\u0440\u0441\u0438\u0442\u0435\u0442\\2 \u043A\u0443\u0440\u0441\\\u041F\u041F\\Lec03LibN\\Lec03LibN\\Lec03LibN.cs",
+              "RelativeToolTip": "Lec03LibN\\Lec03LibN.cs",
+              "ViewState": "AgIAAGMAAAAAAAAAAAAiwHEAAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-20T22:14:48.031Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\\u0423\u043D\u0438\u0432\u0435\u0440\u0441\u0438\u0442\u0435\u0442\\2 \u043A\u0443\u0440\u0441\\\u041F\u041F\\Lec03LibN\\PP03APP\\Program.cs",
+              "RelativeDocumentMoniker": "PP03APP\\Program.cs",
+              "ToolTip": "D:\\\u0423\u043D\u0438\u0432\u0435\u0440\u0441\u0438\u0442\u0435\u0442\\2 \u043A\u0443\u0440\u0441\\\u041F\u041F\\Lec03LibN\\PP03APP\\Program.cs",
+              "RelativeToolTip": "PP03APP\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-20T22:10:05.641Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

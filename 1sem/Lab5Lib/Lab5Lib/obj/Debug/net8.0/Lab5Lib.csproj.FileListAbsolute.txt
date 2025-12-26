@@ -1,0 +1,11 @@
+D:\Университет\2 курс\ПП\Lab5Lib\Lab5Lib\bin\Debug\net8.0\Lab5Lib.deps.json
+D:\Университет\2 курс\ПП\Lab5Lib\Lab5Lib\bin\Debug\net8.0\Lab5Lib.dll
+D:\Университет\2 курс\ПП\Lab5Lib\Lab5Lib\bin\Debug\net8.0\Lab5Lib.pdb
+D:\Университет\2 курс\ПП\Lab5Lib\Lab5Lib\obj\Debug\net8.0\Lab5Lib.GeneratedMSBuildEditorConfig.editorconfig
+D:\Университет\2 курс\ПП\Lab5Lib\Lab5Lib\obj\Debug\net8.0\Lab5Lib.AssemblyInfoInputs.cache
+D:\Университет\2 курс\ПП\Lab5Lib\Lab5Lib\obj\Debug\net8.0\Lab5Lib.AssemblyInfo.cs
+D:\Университет\2 курс\ПП\Lab5Lib\Lab5Lib\obj\Debug\net8.0\Lab5Lib.csproj.CoreCompileInputs.cache
+D:\Университет\2 курс\ПП\Lab5Lib\Lab5Lib\obj\Debug\net8.0\Lab5Lib.dll
+D:\Университет\2 курс\ПП\Lab5Lib\Lab5Lib\obj\Debug\net8.0\refint\Lab5Lib.dll
+D:\Университет\2 курс\ПП\Lab5Lib\Lab5Lib\obj\Debug\net8.0\Lab5Lib.pdb
+D:\Университет\2 курс\ПП\Lab5Lib\Lab5Lib\obj\Debug\net8.0\ref\Lab5Lib.dll

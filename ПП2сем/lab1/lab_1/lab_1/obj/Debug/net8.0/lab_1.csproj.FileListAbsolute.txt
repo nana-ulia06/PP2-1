@@ -1,0 +1,8 @@
+D:\Университет\2 курс\ПП\ПП2сем\lab_1\lab_1\obj\Debug\net8.0\lab_1.GeneratedMSBuildEditorConfig.editorconfig
+D:\Университет\2 курс\ПП\ПП2сем\lab_1\lab_1\obj\Debug\net8.0\lab_1.AssemblyInfoInputs.cache
+D:\Университет\2 курс\ПП\ПП2сем\lab_1\lab_1\obj\Debug\net8.0\lab_1.AssemblyInfo.cs
+D:\Университет\2 курс\ПП\ПП2сем\lab_1\lab_1\obj\Debug\net8.0\lab_1.csproj.CoreCompileInputs.cache
+D:\Университет\2 курс\ПП\ПП2сем\lab1\lab_1\lab_1\obj\Debug\net8.0\lab_1.GeneratedMSBuildEditorConfig.editorconfig
+D:\Университет\2 курс\ПП\ПП2сем\lab1\lab_1\lab_1\obj\Debug\net8.0\lab_1.AssemblyInfoInputs.cache
+D:\Университет\2 курс\ПП\ПП2сем\lab1\lab_1\lab_1\obj\Debug\net8.0\lab_1.AssemblyInfo.cs
+D:\Университет\2 курс\ПП\ПП2сем\lab1\lab_1\lab_1\obj\Debug\net8.0\lab_1.csproj.CoreCompileInputs.cache

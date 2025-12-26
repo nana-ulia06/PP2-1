@@ -1,0 +1,14 @@
+D:\4сем\пп1\SerLoc\DAL_LES\bin\Debug\net8.0\DAL_LES.deps.json
+D:\4сем\пп1\SerLoc\DAL_LES\bin\Debug\net8.0\DAL_LES.runtimeconfig.json
+D:\4сем\пп1\SerLoc\DAL_LES\bin\Debug\net8.0\DAL_LES.dll
+D:\4сем\пп1\SerLoc\DAL_LES\bin\Debug\net8.0\DAL_LES.pdb
+D:\4сем\пп1\SerLoc\DAL_LES\obj\Debug\net8.0\DAL_LES.csproj.AssemblyReference.cache
+D:\4сем\пп1\SerLoc\DAL_LES\obj\Debug\net8.0\DAL_LES.GeneratedMSBuildEditorConfig.editorconfig
+D:\4сем\пп1\SerLoc\DAL_LES\obj\Debug\net8.0\DAL_LES.AssemblyInfoInputs.cache
+D:\4сем\пп1\SerLoc\DAL_LES\obj\Debug\net8.0\DAL_LES.AssemblyInfo.cs
+D:\4сем\пп1\SerLoc\DAL_LES\obj\Debug\net8.0\DAL_LES.csproj.CoreCompileInputs.cache
+D:\4сем\пп1\SerLoc\DAL_LES\obj\Debug\net8.0\DAL_LES.dll
+D:\4сем\пп1\SerLoc\DAL_LES\obj\Debug\net8.0\refint\DAL_LES.dll
+D:\4сем\пп1\SerLoc\DAL_LES\obj\Debug\net8.0\DAL_LES.pdb
+D:\4сем\пп1\SerLoc\DAL_LES\obj\Debug\net8.0\DAL_LES.genruntimeconfig.cache
+D:\4сем\пп1\SerLoc\DAL_LES\obj\Debug\net8.0\ref\DAL_LES.dll

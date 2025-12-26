@@ -1,0 +1,140 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\\u0423\u043D\u0438\u0432\u0435\u0440\u0441\u0438\u0442\u0435\u0442\\2 \u043A\u0443\u0440\u0441\\\u041F\u041F\\\u041F\u041F2\u0441\u0435\u043C\\lab4\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{12D2AEA1-F11D-4C73-AD8C-9B18B63D8F6A}|ServiceLocator_\\ServiceLocator_.csproj|d:\\\u0443\u043D\u0438\u0432\u0435\u0440\u0441\u0438\u0442\u0435\u0442\\2 \u043A\u0443\u0440\u0441\\\u043F\u043F\\\u043F\u043F2\u0441\u0435\u043C\\lab4\\servicelocator_\\serviceprovider.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{12D2AEA1-F11D-4C73-AD8C-9B18B63D8F6A}|ServiceLocator_\\ServiceLocator_.csproj|solutionrelative:servicelocator_\\serviceprovider.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{12D2AEA1-F11D-4C73-AD8C-9B18B63D8F6A}|ServiceLocator_\\ServiceLocator_.csproj|d:\\\u0443\u043D\u0438\u0432\u0435\u0440\u0441\u0438\u0442\u0435\u0442\\2 \u043A\u0443\u0440\u0441\\\u043F\u043F\\\u043F\u043F2\u0441\u0435\u043C\\lab4\\servicelocator_\\servicescope.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{12D2AEA1-F11D-4C73-AD8C-9B18B63D8F6A}|ServiceLocator_\\ServiceLocator_.csproj|solutionrelative:servicelocator_\\servicescope.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{12D2AEA1-F11D-4C73-AD8C-9B18B63D8F6A}|ServiceLocator_\\ServiceLocator_.csproj|d:\\\u0443\u043D\u0438\u0432\u0435\u0440\u0441\u0438\u0442\u0435\u0442\\2 \u043A\u0443\u0440\u0441\\\u043F\u043F\\\u043F\u043F2\u0441\u0435\u043C\\lab4\\servicelocator_\\servicescopefactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{12D2AEA1-F11D-4C73-AD8C-9B18B63D8F6A}|ServiceLocator_\\ServiceLocator_.csproj|solutionrelative:servicelocator_\\servicescopefactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{12D2AEA1-F11D-4C73-AD8C-9B18B63D8F6A}|ServiceLocator_\\ServiceLocator_.csproj|d:\\\u0443\u043D\u0438\u0432\u0435\u0440\u0441\u0438\u0442\u0435\u0442\\2 \u043A\u0443\u0440\u0441\\\u043F\u043F\\\u043F\u043F2\u0441\u0435\u043C\\lab4\\servicelocator_\\scope.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{12D2AEA1-F11D-4C73-AD8C-9B18B63D8F6A}|ServiceLocator_\\ServiceLocator_.csproj|solutionrelative:servicelocator_\\scope.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8044F192-D500-43C0-A874-253859B0D45E}|Test_ServiceLocator_\\Test_ServiceLocator_.csproj|d:\\\u0443\u043D\u0438\u0432\u0435\u0440\u0441\u0438\u0442\u0435\u0442\\2 \u043A\u0443\u0440\u0441\\\u043F\u043F\\\u043F\u043F2\u0441\u0435\u043C\\lab4\\test_servicelocator_\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8044F192-D500-43C0-A874-253859B0D45E}|Test_ServiceLocator_\\Test_ServiceLocator_.csproj|solutionrelative:test_servicelocator_\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{12D2AEA1-F11D-4C73-AD8C-9B18B63D8F6A}|ServiceLocator_\\ServiceLocator_.csproj|d:\\\u0443\u043D\u0438\u0432\u0435\u0440\u0441\u0438\u0442\u0435\u0442\\2 \u043A\u0443\u0440\u0441\\\u043F\u043F\\\u043F\u043F2\u0441\u0435\u043C\\lab4\\servicelocator_\\transient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{12D2AEA1-F11D-4C73-AD8C-9B18B63D8F6A}|ServiceLocator_\\ServiceLocator_.csproj|solutionrelative:servicelocator_\\transient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Transient.cs",
+              "DocumentMoniker": "D:\\\u0423\u043D\u0438\u0432\u0435\u0440\u0441\u0438\u0442\u0435\u0442\\2 \u043A\u0443\u0440\u0441\\\u041F\u041F\\\u041F\u041F2\u0441\u0435\u043C\\lab4\\ServiceLocator_\\Transient.cs",
+              "RelativeDocumentMoniker": "ServiceLocator_\\Transient.cs",
+              "ToolTip": "D:\\\u0423\u043D\u0438\u0432\u0435\u0440\u0441\u0438\u0442\u0435\u0442\\2 \u043A\u0443\u0440\u0441\\\u041F\u041F\\\u041F\u041F2\u0441\u0435\u043C\\lab4\\ServiceLocator_\\Transient.cs",
+              "RelativeToolTip": "ServiceLocator_\\Transient.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-21T10:09:25.893Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ServiceScopeFactory.cs",
+              "DocumentMoniker": "D:\\\u0423\u043D\u0438\u0432\u0435\u0440\u0441\u0438\u0442\u0435\u0442\\2 \u043A\u0443\u0440\u0441\\\u041F\u041F\\\u041F\u041F2\u0441\u0435\u043C\\lab4\\ServiceLocator_\\ServiceScopeFactory.cs",
+              "RelativeDocumentMoniker": "ServiceLocator_\\ServiceScopeFactory.cs",
+              "ToolTip": "D:\\\u0423\u043D\u0438\u0432\u0435\u0440\u0441\u0438\u0442\u0435\u0442\\2 \u043A\u0443\u0440\u0441\\\u041F\u041F\\\u041F\u041F2\u0441\u0435\u043C\\lab4\\ServiceLocator_\\ServiceScopeFactory.cs",
+              "RelativeToolTip": "ServiceLocator_\\ServiceScopeFactory.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-21T10:06:21.797Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ServiceProvider.cs",
+              "DocumentMoniker": "D:\\\u0423\u043D\u0438\u0432\u0435\u0440\u0441\u0438\u0442\u0435\u0442\\2 \u043A\u0443\u0440\u0441\\\u041F\u041F\\\u041F\u041F2\u0441\u0435\u043C\\lab4\\ServiceLocator_\\ServiceProvider.cs",
+              "RelativeDocumentMoniker": "ServiceLocator_\\ServiceProvider.cs",
+              "ToolTip": "D:\\\u0423\u043D\u0438\u0432\u0435\u0440\u0441\u0438\u0442\u0435\u0442\\2 \u043A\u0443\u0440\u0441\\\u041F\u041F\\\u041F\u041F2\u0441\u0435\u043C\\lab4\\ServiceLocator_\\ServiceProvider.cs",
+              "RelativeToolTip": "ServiceLocator_\\ServiceProvider.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAAwCIAAABMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-21T08:11:32.411Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ServiceScope.cs",
+              "DocumentMoniker": "D:\\\u0423\u043D\u0438\u0432\u0435\u0440\u0441\u0438\u0442\u0435\u0442\\2 \u043A\u0443\u0440\u0441\\\u041F\u041F\\\u041F\u041F2\u0441\u0435\u043C\\lab4\\ServiceLocator_\\ServiceScope.cs",
+              "RelativeDocumentMoniker": "ServiceLocator_\\ServiceScope.cs",
+              "ToolTip": "D:\\\u0423\u043D\u0438\u0432\u0435\u0440\u0441\u0438\u0442\u0435\u0442\\2 \u043A\u0443\u0440\u0441\\\u041F\u041F\\\u041F\u041F2\u0441\u0435\u043C\\lab4\\ServiceLocator_\\ServiceScope.cs",
+              "RelativeToolTip": "ServiceLocator_\\ServiceScope.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-20T11:46:58.495Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Scope.cs",
+              "DocumentMoniker": "D:\\\u0423\u043D\u0438\u0432\u0435\u0440\u0441\u0438\u0442\u0435\u0442\\2 \u043A\u0443\u0440\u0441\\\u041F\u041F\\\u041F\u041F2\u0441\u0435\u043C\\lab4\\ServiceLocator_\\Scope.cs",
+              "RelativeDocumentMoniker": "ServiceLocator_\\Scope.cs",
+              "ToolTip": "D:\\\u0423\u043D\u0438\u0432\u0435\u0440\u0441\u0438\u0442\u0435\u0442\\2 \u043A\u0443\u0440\u0441\\\u041F\u041F\\\u041F\u041F2\u0441\u0435\u043C\\lab4\\ServiceLocator_\\Scope.cs",
+              "RelativeToolTip": "ServiceLocator_\\Scope.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAABGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-20T11:46:53.485Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\\u0423\u043D\u0438\u0432\u0435\u0440\u0441\u0438\u0442\u0435\u0442\\2 \u043A\u0443\u0440\u0441\\\u041F\u041F\\\u041F\u041F2\u0441\u0435\u043C\\lab4\\Test_ServiceLocator_\\Program.cs",
+              "RelativeDocumentMoniker": "Test_ServiceLocator_\\Program.cs",
+              "ToolTip": "D:\\\u0423\u043D\u0438\u0432\u0435\u0440\u0441\u0438\u0442\u0435\u0442\\2 \u043A\u0443\u0440\u0441\\\u041F\u041F\\\u041F\u041F2\u0441\u0435\u043C\\lab4\\Test_ServiceLocator_\\Program.cs",
+              "RelativeToolTip": "Test_ServiceLocator_\\Program.cs",
+              "ViewState": "AgIAAC0AAAAAAAAAAAAIwCAAAABIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-20T11:47:40.267Z",
+              "EditorCaption": ""
+            }
+          ]
+        },
+        {
+          "DockedWidth": 362,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{a80febb4-e7e0-4147-b476-21aaf2453969}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

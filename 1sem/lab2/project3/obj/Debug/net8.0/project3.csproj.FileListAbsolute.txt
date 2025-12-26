@@ -1,0 +1,14 @@
+D:\Университет\2 курс\ПП\lab2\project3\obj\Debug\net8.0\project3.GeneratedMSBuildEditorConfig.editorconfig
+D:\Университет\2 курс\ПП\lab2\project3\obj\Debug\net8.0\project3.AssemblyInfoInputs.cache
+D:\Университет\2 курс\ПП\lab2\project3\obj\Debug\net8.0\project3.AssemblyInfo.cs
+D:\Университет\2 курс\ПП\lab2\project3\obj\Debug\net8.0\project3.csproj.CoreCompileInputs.cache
+D:\Университет\2 курс\ПП\lab2\project3\bin\Debug\net8.0\project3.exe
+D:\Университет\2 курс\ПП\lab2\project3\bin\Debug\net8.0\project3.deps.json
+D:\Университет\2 курс\ПП\lab2\project3\bin\Debug\net8.0\project3.runtimeconfig.json
+D:\Университет\2 курс\ПП\lab2\project3\bin\Debug\net8.0\project3.dll
+D:\Университет\2 курс\ПП\lab2\project3\bin\Debug\net8.0\project3.pdb
+D:\Университет\2 курс\ПП\lab2\project3\obj\Debug\net8.0\project3.dll
+D:\Университет\2 курс\ПП\lab2\project3\obj\Debug\net8.0\refint\project3.dll
+D:\Университет\2 курс\ПП\lab2\project3\obj\Debug\net8.0\project3.pdb
+D:\Университет\2 курс\ПП\lab2\project3\obj\Debug\net8.0\project3.genruntimeconfig.cache
+D:\Университет\2 курс\ПП\lab2\project3\obj\Debug\net8.0\ref\project3.dll

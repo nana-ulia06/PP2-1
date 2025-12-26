@@ -1,0 +1,17 @@
+D:\Университет\2 курс\ПП\ПП2сем\lab4\CashCelebrities\bin\Debug\net8.0\CashCelebrities.deps.json
+D:\Университет\2 курс\ПП\ПП2сем\lab4\CashCelebrities\bin\Debug\net8.0\CashCelebrities.dll
+D:\Университет\2 курс\ПП\ПП2сем\lab4\CashCelebrities\bin\Debug\net8.0\CashCelebrities.pdb
+D:\Университет\2 курс\ПП\ПП2сем\lab4\CashCelebrities\bin\Debug\net8.0\DAL_LES.dll
+D:\Университет\2 курс\ПП\ПП2сем\lab4\CashCelebrities\bin\Debug\net8.0\ServiceLocator.dll
+D:\Университет\2 курс\ПП\ПП2сем\lab4\CashCelebrities\bin\Debug\net8.0\DAL_LES.pdb
+D:\Университет\2 курс\ПП\ПП2сем\lab4\CashCelebrities\bin\Debug\net8.0\ServiceLocator.pdb
+D:\Университет\2 курс\ПП\ПП2сем\lab4\CashCelebrities\obj\Debug\net8.0\CashCelebrities.csproj.AssemblyReference.cache
+D:\Университет\2 курс\ПП\ПП2сем\lab4\CashCelebrities\obj\Debug\net8.0\CashCelebrities.GeneratedMSBuildEditorConfig.editorconfig
+D:\Университет\2 курс\ПП\ПП2сем\lab4\CashCelebrities\obj\Debug\net8.0\CashCelebrities.AssemblyInfoInputs.cache
+D:\Университет\2 курс\ПП\ПП2сем\lab4\CashCelebrities\obj\Debug\net8.0\CashCelebrities.AssemblyInfo.cs
+D:\Университет\2 курс\ПП\ПП2сем\lab4\CashCelebrities\obj\Debug\net8.0\CashCelebrities.csproj.CoreCompileInputs.cache
+D:\Университет\2 курс\ПП\ПП2сем\lab4\CashCelebrities\obj\Debug\net8.0\CashCele.EE6BF461.Up2Date
+D:\Университет\2 курс\ПП\ПП2сем\lab4\CashCelebrities\obj\Debug\net8.0\CashCelebrities.dll
+D:\Университет\2 курс\ПП\ПП2сем\lab4\CashCelebrities\obj\Debug\net8.0\refint\CashCelebrities.dll
+D:\Университет\2 курс\ПП\ПП2сем\lab4\CashCelebrities\obj\Debug\net8.0\CashCelebrities.pdb
+D:\Университет\2 курс\ПП\ПП2сем\lab4\CashCelebrities\obj\Debug\net8.0\ref\CashCelebrities.dll

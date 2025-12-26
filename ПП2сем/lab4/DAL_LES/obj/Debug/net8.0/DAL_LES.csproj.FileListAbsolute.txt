@@ -1,0 +1,12 @@
+D:\Университет\2 курс\ПП\ПП2сем\lab4\DAL_LES\bin\Debug\net8.0\DAL_LES.deps.json
+D:\Университет\2 курс\ПП\ПП2сем\lab4\DAL_LES\bin\Debug\net8.0\DAL_LES.dll
+D:\Университет\2 курс\ПП\ПП2сем\lab4\DAL_LES\bin\Debug\net8.0\DAL_LES.pdb
+D:\Университет\2 курс\ПП\ПП2сем\lab4\DAL_LES\obj\Debug\net8.0\DAL_LES.GeneratedMSBuildEditorConfig.editorconfig
+D:\Университет\2 курс\ПП\ПП2сем\lab4\DAL_LES\obj\Debug\net8.0\DAL_LES.AssemblyInfoInputs.cache
+D:\Университет\2 курс\ПП\ПП2сем\lab4\DAL_LES\obj\Debug\net8.0\DAL_LES.AssemblyInfo.cs
+D:\Университет\2 курс\ПП\ПП2сем\lab4\DAL_LES\obj\Debug\net8.0\DAL_LES.csproj.CoreCompileInputs.cache
+D:\Университет\2 курс\ПП\ПП2сем\lab4\DAL_LES\obj\Debug\net8.0\DAL_LES.dll
+D:\Университет\2 курс\ПП\ПП2сем\lab4\DAL_LES\obj\Debug\net8.0\refint\DAL_LES.dll
+D:\Университет\2 курс\ПП\ПП2сем\lab4\DAL_LES\obj\Debug\net8.0\DAL_LES.pdb
+D:\Университет\2 курс\ПП\ПП2сем\lab4\DAL_LES\obj\Debug\net8.0\ref\DAL_LES.dll
+D:\Университет\2 курс\ПП\ПП2сем\lab4\DAL_LES\obj\Debug\net8.0\DAL_LES.csproj.AssemblyReference.cache

@@ -1,0 +1,140 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\\u0423\u043D\u0438\u0432\u0435\u0440\u0441\u0438\u0442\u0435\u0442\\2 \u043A\u0443\u0440\u0441\\\u041F\u041F\\\u041F\u041F2\u0441\u0435\u043C\\mdlab4\\Lab04\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{982F1541-3FD1-4B21-968C-C4CC1146AFB7}|Test_SL_LES\\Test_SL_LES.csproj|d:\\\u0443\u043D\u0438\u0432\u0435\u0440\u0441\u0438\u0442\u0435\u0442\\2 \u043A\u0443\u0440\u0441\\\u043F\u043F\\\u043F\u043F2\u0441\u0435\u043C\\mdlab4\\lab04\\test_sl_les\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{982F1541-3FD1-4B21-968C-C4CC1146AFB7}|Test_SL_LES\\Test_SL_LES.csproj|solutionrelative:test_sl_les\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{560F0C0B-9EA7-4EB8-969B-7217D8A0CC95}|DAL_LES\\DAL_LES.csproj|d:\\\u0443\u043D\u0438\u0432\u0435\u0440\u0441\u0438\u0442\u0435\u0442\\2 \u043A\u0443\u0440\u0441\\\u043F\u043F\\\u043F\u043F2\u0441\u0435\u043C\\mdlab4\\lab04\\dal_les\\cachecelebrities.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{560F0C0B-9EA7-4EB8-969B-7217D8A0CC95}|DAL_LES\\DAL_LES.csproj|solutionrelative:dal_les\\cachecelebrities.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1F90B4FE-CE08-4254-BC2E-EC144C7096C7}|Test_DAL_LES\\Test_DAL_LES.csproj|d:\\\u0443\u043D\u0438\u0432\u0435\u0440\u0441\u0438\u0442\u0435\u0442\\2 \u043A\u0443\u0440\u0441\\\u043F\u043F\\\u043F\u043F2\u0441\u0435\u043C\\mdlab4\\lab04\\test_dal_les\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1F90B4FE-CE08-4254-BC2E-EC144C7096C7}|Test_DAL_LES\\Test_DAL_LES.csproj|solutionrelative:test_dal_les\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{560F0C0B-9EA7-4EB8-969B-7217D8A0CC95}|DAL_LES\\DAL_LES.csproj|d:\\\u0443\u043D\u0438\u0432\u0435\u0440\u0441\u0438\u0442\u0435\u0442\\2 \u043A\u0443\u0440\u0441\\\u043F\u043F\\\u043F\u043F2\u0441\u0435\u043C\\mdlab4\\lab04\\dal_les\\context.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{560F0C0B-9EA7-4EB8-969B-7217D8A0CC95}|DAL_LES\\DAL_LES.csproj|solutionrelative:dal_les\\context.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{560F0C0B-9EA7-4EB8-969B-7217D8A0CC95}|DAL_LES\\DAL_LES.csproj|d:\\\u0443\u043D\u0438\u0432\u0435\u0440\u0441\u0438\u0442\u0435\u0442\\2 \u043A\u0443\u0440\u0441\\\u043F\u043F\\\u043F\u043F2\u0441\u0435\u043C\\mdlab4\\lab04\\dal_les\\repository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{560F0C0B-9EA7-4EB8-969B-7217D8A0CC95}|DAL_LES\\DAL_LES.csproj|solutionrelative:dal_les\\repository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{560F0C0B-9EA7-4EB8-969B-7217D8A0CC95}|DAL_LES\\DAL_LES.csproj|d:\\\u0443\u043D\u0438\u0432\u0435\u0440\u0441\u0438\u0442\u0435\u0442\\2 \u043A\u0443\u0440\u0441\\\u043F\u043F\\\u043F\u043F2\u0441\u0435\u043C\\mdlab4\\lab04\\dal_les\\icommon.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{560F0C0B-9EA7-4EB8-969B-7217D8A0CC95}|DAL_LES\\DAL_LES.csproj|solutionrelative:dal_les\\icommon.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\\u0423\u043D\u0438\u0432\u0435\u0440\u0441\u0438\u0442\u0435\u0442\\2 \u043A\u0443\u0440\u0441\\\u041F\u041F\\\u041F\u041F2\u0441\u0435\u043C\\mdlab4\\Lab04\\Test_SL_LES\\Program.cs",
+              "RelativeDocumentMoniker": "Test_SL_LES\\Program.cs",
+              "ToolTip": "D:\\\u0423\u043D\u0438\u0432\u0435\u0440\u0441\u0438\u0442\u0435\u0442\\2 \u043A\u0443\u0440\u0441\\\u041F\u041F\\\u041F\u041F2\u0441\u0435\u043C\\mdlab4\\Lab04\\Test_SL_LES\\Program.cs",
+              "RelativeToolTip": "Test_SL_LES\\Program.cs",
+              "ViewState": "AgIAAFsAAAAAAAAAAAAQwGUAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-06T08:17:04.024Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "CacheCelebrities.cs",
+              "DocumentMoniker": "D:\\\u0423\u043D\u0438\u0432\u0435\u0440\u0441\u0438\u0442\u0435\u0442\\2 \u043A\u0443\u0440\u0441\\\u041F\u041F\\\u041F\u041F2\u0441\u0435\u043C\\mdlab4\\Lab04\\DAL_LES\\CacheCelebrities.cs",
+              "RelativeDocumentMoniker": "DAL_LES\\CacheCelebrities.cs",
+              "ToolTip": "D:\\\u0423\u043D\u0438\u0432\u0435\u0440\u0441\u0438\u0442\u0435\u0442\\2 \u043A\u0443\u0440\u0441\\\u041F\u041F\\\u041F\u041F2\u0441\u0435\u043C\\mdlab4\\Lab04\\DAL_LES\\CacheCelebrities.cs",
+              "RelativeToolTip": "DAL_LES\\CacheCelebrities.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAYwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-06T08:46:04.864Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\\u0423\u043D\u0438\u0432\u0435\u0440\u0441\u0438\u0442\u0435\u0442\\2 \u043A\u0443\u0440\u0441\\\u041F\u041F\\\u041F\u041F2\u0441\u0435\u043C\\mdlab4\\Lab04\\Test_DAL_LES\\Program.cs",
+              "RelativeDocumentMoniker": "Test_DAL_LES\\Program.cs",
+              "ToolTip": "D:\\\u0423\u043D\u0438\u0432\u0435\u0440\u0441\u0438\u0442\u0435\u0442\\2 \u043A\u0443\u0440\u0441\\\u041F\u041F\\\u041F\u041F2\u0441\u0435\u043C\\mdlab4\\Lab04\\Test_DAL_LES\\Program.cs",
+              "RelativeToolTip": "Test_DAL_LES\\Program.cs",
+              "ViewState": "AgIAAB8AAAAAAAAAAAAQwCgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-06T07:35:35.206Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Context.cs",
+              "DocumentMoniker": "D:\\\u0423\u043D\u0438\u0432\u0435\u0440\u0441\u0438\u0442\u0435\u0442\\2 \u043A\u0443\u0440\u0441\\\u041F\u041F\\\u041F\u041F2\u0441\u0435\u043C\\mdlab4\\Lab04\\DAL_LES\\Context.cs",
+              "RelativeDocumentMoniker": "DAL_LES\\Context.cs",
+              "ToolTip": "D:\\\u0423\u043D\u0438\u0432\u0435\u0440\u0441\u0438\u0442\u0435\u0442\\2 \u043A\u0443\u0440\u0441\\\u041F\u041F\\\u041F\u041F2\u0441\u0435\u043C\\mdlab4\\Lab04\\DAL_LES\\Context.cs",
+              "RelativeToolTip": "DAL_LES\\Context.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-06T07:33:45.337Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ICommon.cs",
+              "DocumentMoniker": "D:\\\u0423\u043D\u0438\u0432\u0435\u0440\u0441\u0438\u0442\u0435\u0442\\2 \u043A\u0443\u0440\u0441\\\u041F\u041F\\\u041F\u041F2\u0441\u0435\u043C\\mdlab4\\Lab04\\DAL_LES\\ICommon.cs",
+              "RelativeDocumentMoniker": "DAL_LES\\ICommon.cs",
+              "ToolTip": "D:\\\u0423\u043D\u0438\u0432\u0435\u0440\u0441\u0438\u0442\u0435\u0442\\2 \u043A\u0443\u0440\u0441\\\u041F\u041F\\\u041F\u041F2\u0441\u0435\u043C\\mdlab4\\Lab04\\DAL_LES\\ICommon.cs",
+              "RelativeToolTip": "DAL_LES\\ICommon.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-06T07:31:32.083Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Repository.cs",
+              "DocumentMoniker": "D:\\\u0423\u043D\u0438\u0432\u0435\u0440\u0441\u0438\u0442\u0435\u0442\\2 \u043A\u0443\u0440\u0441\\\u041F\u041F\\\u041F\u041F2\u0441\u0435\u043C\\mdlab4\\Lab04\\DAL_LES\\Repository.cs",
+              "RelativeDocumentMoniker": "DAL_LES\\Repository.cs",
+              "ToolTip": "D:\\\u0423\u043D\u0438\u0432\u0435\u0440\u0441\u0438\u0442\u0435\u0442\\2 \u043A\u0443\u0440\u0441\\\u041F\u041F\\\u041F\u041F2\u0441\u0435\u043C\\mdlab4\\Lab04\\DAL_LES\\Repository.cs",
+              "RelativeToolTip": "DAL_LES\\Repository.cs",
+              "ViewState": "AgIAAEYAAAAAAAAAAAAcwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-06T07:18:58.791Z",
+              "EditorCaption": ""
+            }
+          ]
+        },
+        {
+          "DockedWidth": 362,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{a80febb4-e7e0-4147-b476-21aaf2453969}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

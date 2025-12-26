@@ -1,0 +1,11 @@
+D:\Университет\2 курс\ПП\Lec03LibN\Lec03LibN\bin\Debug\net8.0\Lec03LibN.deps.json
+D:\Университет\2 курс\ПП\Lec03LibN\Lec03LibN\bin\Debug\net8.0\Lec03LibN.dll
+D:\Университет\2 курс\ПП\Lec03LibN\Lec03LibN\bin\Debug\net8.0\Lec03LibN.pdb
+D:\Университет\2 курс\ПП\Lec03LibN\Lec03LibN\obj\Debug\net8.0\Lec03LibN.GeneratedMSBuildEditorConfig.editorconfig
+D:\Университет\2 курс\ПП\Lec03LibN\Lec03LibN\obj\Debug\net8.0\Lec03LibN.AssemblyInfoInputs.cache
+D:\Университет\2 курс\ПП\Lec03LibN\Lec03LibN\obj\Debug\net8.0\Lec03LibN.AssemblyInfo.cs
+D:\Университет\2 курс\ПП\Lec03LibN\Lec03LibN\obj\Debug\net8.0\Lec03LibN.csproj.CoreCompileInputs.cache
+D:\Университет\2 курс\ПП\Lec03LibN\Lec03LibN\obj\Debug\net8.0\Lec03LibN.dll
+D:\Университет\2 курс\ПП\Lec03LibN\Lec03LibN\obj\Debug\net8.0\refint\Lec03LibN.dll
+D:\Университет\2 курс\ПП\Lec03LibN\Lec03LibN\obj\Debug\net8.0\Lec03LibN.pdb
+D:\Университет\2 курс\ПП\Lec03LibN\Lec03LibN\obj\Debug\net8.0\ref\Lec03LibN.dll

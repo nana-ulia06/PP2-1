@@ -1,0 +1,11 @@
+D:\4сем\пп1\SerLoc\SerLoc\bin\Debug\net8.0\ServiceLocator.deps.json
+D:\4сем\пп1\SerLoc\SerLoc\bin\Debug\net8.0\ServiceLocator.dll
+D:\4сем\пп1\SerLoc\SerLoc\bin\Debug\net8.0\ServiceLocator.pdb
+D:\4сем\пп1\SerLoc\SerLoc\obj\Debug\net8.0\ServiceLocator.GeneratedMSBuildEditorConfig.editorconfig
+D:\4сем\пп1\SerLoc\SerLoc\obj\Debug\net8.0\ServiceLocator.AssemblyInfoInputs.cache
+D:\4сем\пп1\SerLoc\SerLoc\obj\Debug\net8.0\ServiceLocator.AssemblyInfo.cs
+D:\4сем\пп1\SerLoc\SerLoc\obj\Debug\net8.0\ServiceLocator.csproj.CoreCompileInputs.cache
+D:\4сем\пп1\SerLoc\SerLoc\obj\Debug\net8.0\ServiceLocator.dll
+D:\4сем\пп1\SerLoc\SerLoc\obj\Debug\net8.0\refint\ServiceLocator.dll
+D:\4сем\пп1\SerLoc\SerLoc\obj\Debug\net8.0\ServiceLocator.pdb
+D:\4сем\пп1\SerLoc\SerLoc\obj\Debug\net8.0\ref\ServiceLocator.dll
